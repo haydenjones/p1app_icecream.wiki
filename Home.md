@@ -43,12 +43,6 @@ White I am willing to produce the production application that is probably NOT a 
 
 ## Other Desired Features
 
-1) Listen Live on Thursday nights (stream our broadcast)
-2) Join the IRC Chat while listening live
-3) In addition to linking to social media listed above -- display our latest tweets/posts.
-
-## Things to accomplish
-
-1) [All] Build consensus on how we will eventually produce the production and development applications.
-2) [Hayden, Lennon] work on building a "Hello World" version of the application that Lennon can produce.
-3) [Elio] Produce hand drawn sketches of what we want the app to look like.
+1. Listen Live on Thursday nights (stream our broadcast)
+1. Join the IRC Chat while listening live
+1. In addition to linking to social media listed above -- display our latest tweets/posts.
