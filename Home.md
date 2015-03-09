@@ -35,11 +35,11 @@ White I am willing to produce the production application that is probably NOT a 
 
 ## Minimum Viable Product
 
-A) Pull from our RSS Feed and play our media
-B) Link to our Social Media (i.e. Facebook/Twitter)
-C) Calendar of Events (pulled from a public Google Calendar? Or whatever platform is the easiest)
-C) Push Notifications
-D) Pull from a separate RSS feed and list our written blogs
+1. Pull from our RSS Feed and play our media
+1. Link to our Social Media (i.e. Facebook/Twitter)
+1. Calendar of Events (pulled from a public Google Calendar? Or whatever platform is the easiest)
+1. Push Notifications
+1. Pull from a separate RSS feed and list our written blogs
 
 ## Other Desired Features
 
