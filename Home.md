@@ -37,9 +37,9 @@ White I am willing to produce the production application that is probably NOT a 
 
 1. Pull from our RSS Feed and play our media
 1. Link to our Social Media (i.e. Facebook/Twitter)
-* http://facebook.com/priorityonepodcast
-* http://twitter.com/stopriorityone
-* http://youtube.com/p1network
+> * http://facebook.com/priorityonepodcast
+> * http://twitter.com/stopriorityone
+> * http://youtube.com/p1network
 1. Calendar of Events (pulled from a public Google Calendar? Or whatever platform is the easiest)
 1. Push Notifications
 1. Pull from a separate RSS feed and list our written blogs
