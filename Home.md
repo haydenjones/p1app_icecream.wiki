@@ -50,7 +50,7 @@ White I am willing to produce the production application that is probably NOT a 
 1. Join the IRC Chat while listening live
 1. In addition to linking to social media listed above -- display our latest tweets/posts.
 
-## Prototype
+## Prototype Pages
 
 1. Activity to hold podcast feed
 1. Activity to how content for a podcast
