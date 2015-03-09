@@ -1,3 +1,54 @@
 Welcome to the p1app_icecream wiki!
 
 http://stackoverflow.com/questions/17371470/changing-ic-launcher-png-in-android-studio
+
+# Priority One Network - Mobile App
+
+## Roles and Responsibilities
+
+Hayden - Developer - responsible for developing code to produce the client and server side applications.
+
+Elio - Project Management - responsible for setting priorities and co-ordinating people and resources
+
+Lennon - Systems - responsible for creating the production applications from the source of development.  One of the reasons to have Lennon build the application is that we will eventually have to *sign* the applications.
+
+Things that we are probably going to need in the future:
+
+- help with testing
+- development of art assets
+- bug tracking
+- app store management
+
+## Building the applications
+
+Android studio uses gradle so we should be using that as well.  
+
+Additionally, I would like Lennon to comment on running a CI server (I would suggest Jenkins-ci.org) to make sure that the code in github is currently in a state to produce production applications.
+
+White I am willing to produce the production application that is probably NOT a good practice.
+
+## Other Things to keep in mind
+
+- While we are currently only producing an Android app, we should keep an eye open to developing it for other platforms (i.e. iOS)
+- As a result of good coding it should be relatively easy to build this application for another site (like Guard Frequency)
+- How much do we want to consider having this app support multiple languages
+
+## Minimum Viable Product
+
+A) Pull from our RSS Feed and play our media
+B) Link to our Social Media (i.e. Facebook/Twitter)
+C) Calendar of Events (pulled from a public Google Calendar? Or whatever platform is the easiest)
+C) Push Notifications
+D) Pull from a separate RSS feed and list our written blogs
+
+## Other Desired Features
+
+1) Listen Live on Thursday nights (stream our broadcast)
+2) Join the IRC Chat while listening live
+3) In addition to linking to social media listed above -- display our latest tweets/posts.
+
+## Things to accomplish
+
+1) [All] Build consensus on how we will eventually produce the production and development applications.
+2) [Hayden, Lennon] work on building a "Hello World" version of the application that Lennon can produce.
+3) [Elio] Produce hand drawn sketches of what we want the app to look like.
