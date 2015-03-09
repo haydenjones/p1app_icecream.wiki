@@ -49,3 +49,12 @@ White I am willing to produce the production application that is probably NOT a 
 1. Listen Live on Thursday nights (stream our broadcast)
 1. Join the IRC Chat while listening live
 1. In addition to linking to social media listed above -- display our latest tweets/posts.
+
+## Prototype
+
+1. Activity to hold podcast feed
+1. Activity to how content for a podcast
+1. Activity to show social media links
+1. Activity to show Calendar of Events
+1. Activity to show News Feed
+1. Activity to show Push Notifications
