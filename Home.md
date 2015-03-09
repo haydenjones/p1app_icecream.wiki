@@ -37,9 +37,6 @@ White I am willing to produce the production application that is probably NOT a 
 
 1. Pull from our RSS Feed and play our media
 1. Link to our Social Media (i.e. Facebook/Twitter)
-> * http://facebook.com/priorityonepodcast
-> * http://twitter.com/stopriorityone
-> * http://youtube.com/p1network
 1. Calendar of Events (pulled from a public Google Calendar? Or whatever platform is the easiest)
 1. Push Notifications
 1. Pull from a separate RSS feed and list our written blogs
@@ -54,7 +51,12 @@ White I am willing to produce the production application that is probably NOT a 
 
 1. Activity to hold podcast feed
 1. Activity to how content for a podcast
-1. Activity to show social media links
 1. Activity to show Calendar of Events
 1. Activity to show News Feed
 1. Activity to show Push Notifications
+1. Activity to show social media links
+
+> http://facebook.com/priorityonepodcast
+> http://twitter.com/stopriorityone
+> http://youtube.com/p1network
+> http://cafepress.com/priorityonepodcast
