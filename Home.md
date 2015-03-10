@@ -1,8 +1,10 @@
 Welcome to the p1app_icecream wiki!
 
-http://stackoverflow.com/questions/17371470/changing-ic-launcher-png-in-android-studio
-
 # Priority One Network - Mobile App
+
+## Helpful Programmer Links
+
+http://stackoverflow.com/questions/17371470/changing-ic-launcher-png-in-android-studio
 
 ## Roles and Responsibilities
 
@@ -48,6 +50,8 @@ White I am willing to produce the production application that is probably NOT a 
 1. In addition to linking to social media listed above -- display our latest tweets/posts.
 
 ## Prototype Pages
+
+Currently we are developing a prototype app.  It is being customized to work well on my smart phone.  (i.e. Android 4.0 and screen size of 800x480 pixels)
 
 1. Activity to hold podcast feed
 1. Activity to how content for a podcast
