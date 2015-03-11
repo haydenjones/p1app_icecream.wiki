@@ -54,7 +54,7 @@ White I am willing to produce the production application that is probably NOT a 
 Currently we are developing a prototype app.  It is being customized to work well on my smart phone.  (i.e. Android 4.0 and screen size of 800x480 pixels)
 
 1. Activity to hold podcast feed
-1. Activity to how content for a podcast
+1. Activity to hold content for a podcast
 1. Activity to show Calendar of Events
 1. Activity to show News Feed
 1. Activity to show Push Notifications
