@@ -1,3 +1,5 @@
+Code from: https://github.com/square/okhttp/wiki/Recipes
+
  private final OkHttpClient client = new OkHttpClient();
 
   public void run() throws Exception {
