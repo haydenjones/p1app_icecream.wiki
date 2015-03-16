@@ -1,5 +1,7 @@
 Code from: https://github.com/square/okhttp/wiki/Recipes
 
+http://stackoverflow.com/questions/15775745/android-mediaplayer-stream-online-mp3-file
+
  private final OkHttpClient client = new OkHttpClient();
 
   public void run() throws Exception {
