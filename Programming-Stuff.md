@@ -1,3 +1,7 @@
+In case you want to pull back items from earlier in the feed:
+
+http://priorityonepodcast.com/category/articles/feed/?paged=3
+
 Code from: https://github.com/square/okhttp/wiki/Recipes
 
 http://stackoverflow.com/questions/15775745/android-mediaplayer-stream-online-mp3-file
