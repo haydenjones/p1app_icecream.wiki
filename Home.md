@@ -6,6 +6,10 @@ Welcome to the p1app_icecream wiki!
 
 http://stackoverflow.com/questions/17371470/changing-ic-launcher-png-in-android-studio
 
+## Signing and Keystore Links
+
+http://stackoverflow.com/questions/4325263/how-to-import-a-cer-certificate-into-a-java-keystore
+
 ## Roles and Responsibilities
 
 Hayden - Developer - responsible for developing code to produce the client and server side applications.
